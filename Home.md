@@ -11,3 +11,4 @@ This wiki contains multiple tabs:
 * **publishing your FAIR data:** shows you how you can publish your data online (not openly accesible yet!)
 * **enabling federated learning:** lets you connect to a Personal Health Train infrastructure
 
+To continue please click on the tab 'prerquisites' on the right to continue this tutorial.
