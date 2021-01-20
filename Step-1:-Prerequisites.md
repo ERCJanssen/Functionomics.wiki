@@ -32,7 +32,7 @@ If you need some more help, here you can find a tutorial on how to download and 
 
 Now your computer is ready to start with the tutorial.
 
-Click on the next tab ' ' and follow the instructions.
+Click on the next tab 'Downloads' and follow the instructions.
 
 
 
