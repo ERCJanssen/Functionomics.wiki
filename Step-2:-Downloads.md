@@ -1,5 +1,6 @@
 Now you have the right equipement and software installed you just need some files that are specific to this case.
 
+## Data file
 To start of you need a dataset with 'functionomics' data.
 Click here to download the .csv file with xx dummy patients, or you can use any .csv file contains the following headers:
 Study_id,N_levels_fused,Surgery_type,Diagnosis_Cat,Postop_compl,Age,Sex,ASA,BMI,Smoking,MAX_pain,ODI,PCS,HADS_angst,HADS_depressie,Finger_floor_disctance,Motor_control,Sorensen,Medx_avr_diff_norm,Steep_WRpeak_kg,LOS,MILAS_0,t1_max_pain
@@ -13,3 +14,7 @@ The permitted labels are:
 * Smoking (0,1) 0=no, 1=yes
 
 ### Example
+
+## R2RML script
+If you click here you can download the R2RML script which will transform your data into RDF triples. 
+
