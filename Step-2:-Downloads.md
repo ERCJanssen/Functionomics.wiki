@@ -16,5 +16,16 @@ The permitted labels are:
 ### Example
 
 ## R2RML script
-If you click here you can download the R2RML script which will transform your data into RDF triples. 
+If you click here you can download the R2RML script which will transform your data into RDF triples.
+
+## Query 
+Using this query you can publish your RDF triples on the web (locally).
+
+## Script
+This example script is made using R version 3.6.2, however you could use any statistical analysis software, like SPSS, MATLAB or STATA to make such a script. In our script we do some basic summary statistics and a logistic regression analysis. 
+
+Now you have all the files nessecary to conduct the tutorial.
+Click on the next page ' ' to continue. 
+
+
 
