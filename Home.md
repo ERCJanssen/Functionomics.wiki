@@ -1,4 +1,4 @@
-### Welcome to the Functionomics wiki!
+### Welcome to the Functionomics wiki
 
 On this Wiki we will give a step by step explenation of how to create FAIR 'functionomics' data using a practical example.
 Moreover, we will show how you can publish this data on the web so it can be used for federated learning. 
