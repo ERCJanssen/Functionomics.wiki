@@ -1,6 +1,4 @@
-### You found the prerequisites tab, good!
-
-Here we will tell you  is nessecary for conducting this tutorial:
+### Here we will tell you  is nessecary for conducting this tutorial:
 
 ## Hardware
 * 40GB of storage available
@@ -15,7 +13,8 @@ Here we will tell you  is nessecary for conducting this tutorial:
 
 ## Software
 Software mandatory for this tutorial:
-* You only need to install Docker
+* You only need to install Docker, please make sure you comply to all prerequisites before installing docker.
+
 
 
 
